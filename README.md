@@ -12,6 +12,7 @@
 | [0412-fizz-buzz](https://github.com/viswapramod70/leetcode-dsa/tree/master/0412-fizz-buzz) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/viswapramod70/leetcode-dsa/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/viswapramod70/leetcode-dsa/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [3894-traffic-signal-color](https://github.com/viswapramod70/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -170,6 +171,7 @@
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/viswapramod70/leetcode-dsa/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1817-calculate-money-in-leetcode-bank](https://github.com/viswapramod70/leetcode-dsa/tree/master/1817-calculate-money-in-leetcode-bank) |
 | [3676-smallest-number-with-all-set-bits](https://github.com/viswapramod70/leetcode-dsa/tree/master/3676-smallest-number-with-all-set-bits) |
+| [3894-traffic-signal-color](https://github.com/viswapramod70/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -178,6 +180,7 @@
 | [0412-fizz-buzz](https://github.com/viswapramod70/leetcode-dsa/tree/master/0412-fizz-buzz) |
 | [0861-flipping-an-image](https://github.com/viswapramod70/leetcode-dsa/tree/master/0861-flipping-an-image) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/viswapramod70/leetcode-dsa/tree/master/2271-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/viswapramod70/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
